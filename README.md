@@ -17,7 +17,8 @@ Vue 3、Vite 與 Vue Router 個人作品集。此公開網站原始碼不包含�
 - Hash History 避免 GitHub Pages 重新整理非首頁路由時 404。
 - 作品圖為原創文字概覽示意，並非實際介面截圖；Demo 與履歷下載待確認後補上。
 
-## 部署
-建立 hellolena24.github.io 公開 Repository，將本目錄（不含 node_modules 與 dist）推送至 main。
-在 Settings → Pages 選擇 GitHub Actions；.github/workflows/deploy.yml 會建置並發布。
-公開前應確認作品詳細資訊及附件使用權；不要將私人履歷資料放在此 Repository。
+## 專案與發布
+- portfolio/ 為完整 Vue 原始碼；先進入此目錄，再執行 npm ci、npm run dev。
+- 根目錄 index.html 及 assets/ 是正式建置產物，供 GitHub Pages 直接發布。
+- GitHub Actions 工作流程可從 portfolio/ 建置 dist。若採 main branch / root 發布，重新建置後將 dist/ 內容同步至根目錄並提交，保持 .nojekyll。
+- 不要公開私人履歷及前公司內部附件。
