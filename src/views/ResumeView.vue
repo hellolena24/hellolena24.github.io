@@ -1,0 +1,1 @@
+<template><section class="container page"><p class="eyebrow">RESUME</p><h1>履歷與職涯方向</h1><p class="lead">數位產品企劃、軟體／系統企劃、UI/UX 設計。</p><div class="skill"><h2>履歷下載</h2><p>正式求職履歷含私人聯絡資訊，待確認公開範圍後提供下載。</p><a class="text-button" href="https://github.com/hellolena24" target="_blank" rel="noopener">GitHub ↗</a></div></section></template>

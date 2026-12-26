@@ -1,0 +1,4 @@
+<script setup>
+defineProps({project:{type:Object,required:true}})
+</script>
+<template><article class="detail"><div :class="['detail-cover',project.theme]"><span>{{project.category}}</span><h1>{{project.title}}</h1><p>{{project.status}}</p></div><div class="detail-grid"><aside><p class="eyebrow">我的角色</p><p>{{project.role}}</p><div class="tags"><span v-for="tag in project.tags" :key="tag">{{tag}}</span></div></aside><div class="case"><section><h2>問題與需求</h2><p>{{project.problem}}</p></section><section><h2>規劃與行動</h2><ol><li v-for="step in project.process" :key="step">{{step}}</li></ol></section><section><h2>成果與狀態</h2><p>{{project.result}}</p><a v-if="project.link" class="text-button" :href="project.link" target="_blank" rel="noopener">瀏覽正式網站 ↗</a></section><section><h2>反思與下一步</h2><p>{{project.reflection}}</p></section></div></div></article></template>
