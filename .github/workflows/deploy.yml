@@ -25,9 +25,18 @@ jobs:
       - run: npm run build
         working-directory: portfolio
       - uses: actions/configure-pages@v5
+      # Temporary public preview: keep the full Vue build for development,
+      # but deploy only the root Coming Soon HTML. To resume the full website,
+      # remove this step and change the artifact path back to portfolio/dist.
+      - name: Prepare temporary Coming Soon page
+        run: |
+          mkdir -p pages-preview
+          cp index.html pages-preview/index.html
+          cp index.html pages-preview/404.html
+          touch pages-preview/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: portfolio/dist
+          path: pages-preview
   deploy:
     environment:
       name: github-pages
